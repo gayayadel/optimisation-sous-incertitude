@@ -1,0 +1,11 @@
+# Systeme / editeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Julia
+Manifest.toml
+*.jl.cov
+*.jl.mem

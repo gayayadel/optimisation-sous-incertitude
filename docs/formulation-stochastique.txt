@@ -1,0 +1,14 @@
+min  ∑ (cj * xj) + ∑ ps * (∑ ∑ (fj * βi * yijs))
+   j=1          s∈S      i=1 j=1
+
+
+S.C.  (Subject To)
+
+∑ xj >= M,   ∑ (cj * xj) <= U
+j=1             j=1
+
+∑ yijs = dis, ∀ i ∈ {1,...,m}, ∀ s ∈ S
+j=1
+
+∑ yijs <= xj, ∀ j ∈ {1,...,n}, ∀ s ∈ S
+i=1
